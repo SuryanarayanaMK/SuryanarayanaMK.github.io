@@ -2293,7 +2293,7 @@ input[type=button]:disabled,
   position: fixed;
   text-align: right;
   top: 0;
-  width: 35%;
+  width: 25%;
 }
 #header > * {
   -moz-flex-shrink: 0;
@@ -2379,10 +2379,10 @@ input[type=button]:disabled,
 
 /* Main */
 #main {
-  margin-left: 35%;
+  margin-left: 25%;
   max-width: 54em;
   padding: 8em 4em 4em 4em;
-  width: calc(100% - 35%);
+  width: calc(100% - 25%);
 }
 #main > section {
   border-top: solid 2px #efefef;
